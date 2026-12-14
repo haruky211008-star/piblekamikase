@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+  --main-color: #f8fafc;
+  --muted-color: #94a3b8;
+  --box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+  --bg-main: #0b1120;
+  --bg-surface: #1e293b;
+  --bg-input: #0f172a;
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --bg-yellow: linear-gradient(135deg, #2a2212 0%, #1e1b16 100%);
+  --border-yellow: rgba(250, 204, 21, 0.35);
+  --bg-green-light: linear-gradient(135deg, #0f2922 0%, #132520 100%);
+  --border-green: rgba(52, 211, 153, 0.38);
+  --bg-red: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+  color: var(--main-color);
+  background: radial-gradient(circle at top center, #172554 0%, #0b1120 45%, #070b14 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header_main {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(11, 17, 32, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  padding: 14px 20px;
+  z-index: 10;
+}
+
+.header_content {
+  margin: 0 auto;
+  max-width: 640px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.header_brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header_icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 6px rgba(99, 102, 241, 0.4));
+}
+
+.header_main h1 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--main-color);
+}
+
+.student_info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.student_badge {
+  font-size: 0.78rem;
+  font-weight: 500;
+  background-color: rgba(30, 41, 59, 0.9);
+  color: #e2e8f0;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.student_badge--group {
+  background-color: rgba(99, 102, 241, 0.2);
+  border-color: rgba(129, 140, 248, 0.4);
+  color: #c7d2fe;
+  font-weight: 600;
+}
+
+.main_main {
+  flex: 1;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 28px 16px;
+}
+
+.container {
+  width: 100%;
+}
+
+.main_main .form {
+  background-color: var(--bg-surface);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: var(--box-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.form_input {
+  width: 100%;
+  padding: 13px 16px;
+  background-color: var(--bg-input);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--main-color);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form_input::placeholder {
+  color: #64748b;
+}
+
+.form_input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22);
+}
+
+.empty-warning {
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background-color: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  color: #fca5a5;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.form_button {
+  width: fit-content;
+  padding: 11px 22px;
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.form_button:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.main_main .task_main {
+  width: 100%;
+  padding: 18px 20px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--box-shadow);
+  gap: 16px;
+  transition: transform 0.18s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.main_main .task_main:hover {
+  transform: translateY(-2px);
+}
+
+.yellow {
+  background: var(--bg-yellow);
+  border: 1px solid var(--border-yellow);
+}
+
+.green {
+  background: var(--bg-green-light);
+  border: 1px solid var(--border-green);
+}
+
+.main_main .task_main p {
+  font-size: 1.08rem;
+  font-weight: 500;
+  margin: 0;
+  word-break: break-word;
+  color: #f1f5f9;
+}
+
+.main_main .task_main p.line-through {
+  color: var(--muted-color);
+}
+
+.main_main .task_icons-group {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.main_main .task_main .task_icons-group .task_action-btn {
+  width: 68px;
+  height: 26px;
+  background-color: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main_main .task_main .task_icons-group .task_check-icon:hover {
+  background-color: rgba(16, 185, 129, 0.22);
+  border-color: #34d399;
+  color: #6ee7b7;
+}
+
+.main_main .task_main .task_icons-group .task_undo-icon:hover {
+  background-color: rgba(250, 204, 21, 0.2);
+  border-color: #facc15;
+  color: #fde047;
+}
+
+.main_main .task_main .task_icons-group .task_trash-icon:hover {
+  background-color: rgba(239, 68, 68, 0.22);
+  border-color: #f87171;
+  color: #fca5a5;
+}
+
+.alert {
+  width: 100%;
+  padding: 26px 20px;
+  border-radius: 16px;
+  background-color: rgba(30, 41, 59, 0.7);
+  border: 1px dashed rgba(148, 163, 184, 0.28);
+  box-shadow: var(--box-shadow);
+  text-align: center;
+  font-weight: 500;
+  color: var(--muted-color);
+}
+
+.footer_main {
+  width: 100%;
+  min-height: 60px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: auto;
+  font-size: 0.85rem;
+  color: var(--muted-color);
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.d-block {
+  display: block !important;
+}
+
+.d-none {
+  display: none !important;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
